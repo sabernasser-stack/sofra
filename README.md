@@ -4,6 +4,8 @@ An Arabic (RTL) ordering page for a small home kitchen: a filterable menu, a car
 
 ![Preview](docs/preview.png)
 
+**Live demo:** https://sabernasser-stack.github.io/sofra/
+
 **This is a self-built demo.** The kitchen, the dishes and the prices are placeholders, and no order is ever sent.
 
 ## What it demonstrates
