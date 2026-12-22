@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>الصفرة — مطبخ بيتي وطلبات واتساب</title>
+  <meta name="description" content="الصفرة: منيو مطبخ بيتي مع سلة طلبات تحسب الإجمالي وترسل الطلب على واتساب. صفحة نموذج من تصميم Eng Saber." />
+  <meta name="theme-color" content="#7c2d12" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%237c2d12'/><text x='32' y='45' font-size='34' text-anchor='middle' fill='%23fde68a' font-family='sans-serif'>ص</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="demo-bar" role="note"><strong>ديمو</strong> صفحة نموذج من تصميم <b>Eng Saber</b> — المطعم غير حقيقي والطلبات لا تُرسل فعليًا.</div>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">ص</span>الصفرة</a>
+      <nav class="nav-links" aria-label="روابط الصفحة">
+        <a href="#menu">المنيو</a>
+        <a href="#story">حكايتنا</a>
+        <a href="#order">اطلب</a>
+        <a href="#visit">العنوان</a>
+      </nav>
+      <button class="cart-btn" id="cart-open" aria-controls="cart" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h2.2l2.4 11.2A2 2 0 0 0 8.6 16h9.3a2 2 0 0 0 2-1.6L21.5 7H5.2"/></svg>
+        <span>السلة</span>
+        <b id="cart-count">0</b>
+      </button>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="فتح القائمة"><span></span><span></span><span></span></button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="#menu">المنيو</a>
+      <a href="#story">حكايتنا</a>
+      <a href="#order">اطلب</a>
+      <a href="#visit">العنوان</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">مطبخ بيتي · بني سويف</span>
+          <h1>أكل بيتي طازة<br /><span class="grad">يوصلك سخن على بابك</span></h1>
+          <p class="lead">بنطبخ كل يوم بكميات محدودة، بمكونات من السوق الصبح. اختار من المنيو، والسلة بتحسب الإجمالي، والطلب بيوصلنا على واتساب.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#menu">شوف المنيو</a>
+            <a class="btn btn-ghost" href="#order">ازاي تطلب</a>
+          </div>
+          <ul class="badges">
+            <li>توصيل خلال 45 دقيقة</li>
+            <li>أقل طلب 60 جنيه</li>
+            <li>الدفع كاش أو محفظة</li>
+          </ul>
+        </div>
+        <div class="hero-plate" aria-hidden="true">
+          <svg class="plate-art" viewBox="0 0 400 400" role="presentation">
+            <defs>
+              <radialGradient id="plateBg" cx="38%" cy="30%" r="75%">
+                <stop offset="0%" stop-color="#fffdf9"/>
+                <stop offset="70%" stop-color="#f2e4cf"/>
+                <stop offset="100%" stop-color="#e3cfb2"/>
+              </radialGradient>
+              <radialGradient id="riceG" cx="40%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#fff8e7"/>
+                <stop offset="100%" stop-color="#f0dfb8"/>
+              </radialGradient>
+              <linearGradient id="meatG" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#8a4a1f"/>
+                <stop offset="100%" stop-color="#5c2c0e"/>
+              </linearGradient>
+              <linearGradient id="leafG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#86c15a"/>
+                <stop offset="100%" stop-color="#3f7a24"/>
+              </linearGradient>
+            </defs>
+            <circle cx="200" cy="200" r="188" fill="#fff" opacity=".85"/>
+            <circle cx="200" cy="200" r="176" fill="url(#plateBg)"/>
+            <circle cx="200" cy="200" r="140" fill="#fffdf8" opacity=".7"/>
+            <ellipse cx="252" cy="214" rx="82" ry="58" fill="url(#riceG)"/>
+            <ellipse cx="252" cy="206" rx="66" ry="44" fill="#fff9ec" opacity=".75"/>
+            <g fill="#e8d6ac">
+              <ellipse cx="228" cy="200" rx="7" ry="3.4" transform="rotate(-18 228 200)"/>
+              <ellipse cx="262" cy="192" rx="7" ry="3.4" transform="rotate(12 262 192)"/>
+              <ellipse cx="286" cy="212" rx="7" ry="3.4" transform="rotate(-8 286 212)"/>
+              <ellipse cx="244" cy="226" rx="7" ry="3.4" transform="rotate(22 244 226)"/>
+              <ellipse cx="274" cy="234" rx="7" ry="3.4" transform="rotate(-24 274 234)"/>
+            </g>
+            <g>
+              <rect x="96" y="150" width="34" height="112" rx="17" fill="url(#meatG)" transform="rotate(-14 113 206)"/>
+              <rect x="146" y="142" width="34" height="112" rx="17" fill="url(#meatG)" transform="rotate(6 163 198)"/>
+              <line x1="100" y1="250" x2="96" y2="286" stroke="#b08968" stroke-width="6" stroke-linecap="round"/>
+              <line x1="156" y1="248" x2="160" y2="284" stroke="#b08968" stroke-width="6" stroke-linecap="round"/>
+            </g>
+            <g>
+              <circle cx="146" cy="262" r="20" fill="url(#leafG)"/>
+              <circle cx="176" cy="276" r="15" fill="#5fa233"/>
+              <circle cx="126" cy="278" r="13" fill="#79b84a"/>
+              <circle cx="188" cy="142" r="11" fill="#e0492f"/>
+              <circle cx="206" cy="130" r="9" fill="#ef6a4f"/>
+            </g>
+            <g transform="rotate(-18 108 158)">
+              <circle cx="108" cy="158" r="22" fill="#fde047"/>
+              <circle cx="108" cy="158" r="16" fill="#fef9c3"/>
+              <path d="M92 158h32M108 142v32" stroke="#facc15" stroke-width="2"/>
+            </g>
+            <g fill="#3f7a24" opacity=".85">
+              <circle cx="212" cy="258" r="4"/><circle cx="228" cy="266" r="3"/><circle cx="196" cy="270" r="3.5"/>
+            </g>
+          </svg>
+          <span class="plate-tag">طازة من المطبخ</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu">
+      <div class="container">
+        <header class="section-head">
+          <h2>المنيو</h2>
+          <p>الأسعار بالجنيه، والكميات محدودة يوميًا.</p>
+        </header>
+        <div class="tabs" role="tablist" aria-label="أقسام المنيو">
+          <button role="tab" class="tab is-on" data-cat="all" aria-selected="true">الكل</button>
+          <button role="tab" class="tab" data-cat="main" aria-selected="false">أطباق رئيسية</button>
+          <button role="tab" class="tab" data-cat="side" aria-selected="false">مقبلات</button>
+          <button role="tab" class="tab" data-cat="drink" aria-selected="false">مشروبات</button>
+          <button role="tab" class="tab" data-cat="sweet" aria-selected="false">حلو</button>
+        </div>
+        <div class="dish-grid" id="dish-grid"></div>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="container story-grid">
+        <div class="story-card">
+          <h2>حكايتنا</h2>
+          <p>بدأنا بمطبخ صغير ووصفات العيلة: محشي، كفتة، ورق عنب، وطواجن بتتعمل على نار هادية. كل حاجة بتتحضر في نفس اليوم، ومفيش تسخين ولا أكل بايت.</p>
+          <p>الطلبات بتتاخد لحد الساعة 8 بالليل، والتوصيل داخل بني سويف فقط.</p>
+          <ul class="ticks">
+            <li>مكونات طازة من السوق كل صباح</li>
+            <li>تحضير بعد الطلب، مش قبله</li>
+            <li>تغليف حراري يحافظ على السخونة</li>
+          </ul>
+        </div>
+        <div class="story-stats">
+          <div><strong>+900</strong><span>طلب في 2026</span></div>
+          <div><strong>4.8</strong><span>تقييم العملاء</span></div>
+          <div><strong>12</strong><span>طبق في المنيو</span></div>
+          <div><strong>45د</strong><span>متوسط التوصيل</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section order" id="order">
+      <div class="container order-grid">
+        <div>
+          <h2>إزاي تطلب؟</h2>
+          <ol class="steps">
+            <li><b>اختار الأطباق</b><span>اضغط «أضف» على أي طبق، والسلة هتحسب الإجمالي لوحدها.</span></li>
+            <li><b>راجع السلة</b><span>تعدّل الكميات أو تحذف أي طبق قبل الإرسال.</span></li>
+            <li><b>ابعت على واتساب</b><span>هيتبعتلك نص الطلب جاهز، وترسله للمطبخ بتأكيد العنوان.</span></li>
+          </ol>
+        </div>
+        <div class="order-card">
+          <h3>ملاحظات مهمة</h3>
+          <ul class="ticks">
+            <li>آخر ميعاد للطلبات 8:00 م.</li>
+            <li>التوصيل 15 جنيه داخل المدينة، ومجاني فوق 250 جنيه.</li>
+            <li>الأطباق الحارة بتتعمل بعد الطلب بـ 20 دقيقة.</li>
+            <li>الأسعار دي نموذج تجريبي للصفحة.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-card">
+          <h2>العنوان والمواعيد</h2>
+          <p class="address">بني سويف — شارع أحمد عرابي، أمام مسجد النور (نموذج تجريبي)</p>
+          <ul class="hours-list">
+            <li><span>السبت – الخميس</span><b>12:00 م – 10:00 م</b></li>
+            <li><span>الجمعة</span><b>2:00 م – 10:00 م</b></li>
+            <li><span>آخر طلب</span><b>8:00 م</b></li>
+          </ul>
+        </div>
+        <div class="map-card" aria-hidden="true">
+          <div class="map-grid"></div>
+          <div class="map-pin"></div>
+          <span class="map-label">الصفرة — بني سويف</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">ص</span>الصفرة</a>
+        <p>صفحة نموذج من تصميم Eng Saber لعرض واجهة مطعم بسلة طلبات تتحول لرسالة واتساب.</p>
+      </div>
+      <div><h4>روابط</h4><a href="#menu">المنيو</a><a href="#order">الطلب</a><a href="#visit">العنوان</a></div>
+      <div><h4>تواصل</h4><a href="tel:+200000000000" dir="ltr">+20 000 000 0000</a><a href="#top">واتساب المطبخ</a></div>
+    </div>
+    <div class="container copyright">© <span id="year"></span> الصفرة — ديمو تعليمي.</div>
+  </footer>
+
+  <aside class="cart" id="cart" aria-labelledby="cart-title" hidden>
+    <header class="cart-head">
+      <h3 id="cart-title">سلة الطلب</h3>
+      <button class="cart-close" id="cart-close" aria-label="غلق السلة">×</button>
+    </header>
+    <div class="cart-body" id="cart-body"></div>
+    <footer class="cart-foot">
+      <div class="cart-row"><span>الإجمالي</span><b id="cart-total">0 جنيه</b></div>
+      <p class="cart-note" id="cart-note">التوصيل 15 جنيه، ومجاني فوق 250 جنيه.</p>
+      <a class="btn btn-primary btn-block" id="cart-send" href="#" target="_blank" rel="noopener">ابعت الطلب على واتساب</a>
+    </footer>
+  </aside>
+  <div class="cart-backdrop" id="cart-backdrop" hidden></div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
