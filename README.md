@@ -1,8 +1,8 @@
 # Al-Sofra — home kitchen menu with a WhatsApp order cart
 
-An Arabic (RTL) ordering page for a small home kitchen: a filterable menu, a cart drawer with quantities and totals, delivery rules, and a checkout button that builds the whole order as a WhatsApp message.
+![Al-Sofra at work: filtering the menu by course, adding dishes, and the cart drawer with quantities and totals](docs/preview.gif)
 
-![Preview](docs/preview.png)
+An Arabic (RTL) ordering page for a small home kitchen: a filterable menu, a cart drawer with quantities and totals, delivery rules, and a checkout button that builds the whole order as a WhatsApp message.
 
 **Live demo:** https://sabernasser-stack.github.io/sofra/
 
